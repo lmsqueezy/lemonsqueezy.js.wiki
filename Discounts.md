@@ -42,7 +42,7 @@ Returns a discount object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/discounts/index.ts#L17-L76) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/discounts/types.ts#L157) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/discounts/index.test.ts#L18-L172)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/discounts/index.ts#L17-L76) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/discounts/types.ts#L157) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/discounts/index.test.ts#L18-L172)
 
 # deleteDiscount
 
@@ -83,7 +83,7 @@ Returns a status code `204` and `No Content` response on success.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/discounts/index.ts#L117-L123) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/discounts/index.test.ts#L407-L422)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/discounts/index.ts#L117-L123) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/discounts/index.test.ts#L407-L422)
 
 # getDiscount
 
@@ -135,7 +135,7 @@ Returns a discount object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/discounts/index.ts#L104-L109) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/discounts/types.ts#L157) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/discounts/index.test.ts#L174-L318)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/discounts/index.ts#L104-L109) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/discounts/types.ts#L157) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/discounts/index.test.ts#L174-L318)
 
 # listDiscounts
 
@@ -205,4 +205,4 @@ Returns a paginated list of discount objects ordered by `created_at`.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/discounts/index.ts#L90-L94) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/discounts/types.ts#L158) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/discounts/index.test.ts#L320-L405)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/discounts/index.ts#L90-L94) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/discounts/types.ts#L158) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/discounts/index.test.ts#L320-L405)

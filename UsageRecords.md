@@ -39,7 +39,7 @@ Returns a usage record object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/usageRecords/index.ts#L52-L75) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/usageRecords/types.ts#L56) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/usageRecords/index.test.ts#L22-L101)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/usageRecords/index.ts#L52-L75) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/usageRecords/types.ts#L56) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/usageRecords/index.test.ts#L22-L101)
 
 # getUsageRecord
 
@@ -91,7 +91,7 @@ Returns a usage record object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/usageRecords/index.ts#L18-L23) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/usageRecords/types.ts#L56) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/usageRecords/index.test.ts#L193-L257)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/usageRecords/index.ts#L18-L23) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/usageRecords/types.ts#L56) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/usageRecords/index.test.ts#L193-L257)
 
 # listUsageRecords
 
@@ -161,4 +161,4 @@ Returns a paginated list of usage record objects ordered by `created_at` (descen
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/usageRecords/index.ts#L37-L41) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/usageRecords/types.ts#L57-L61) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/usageRecords/index.test.ts#L103-L191)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/usageRecords/index.ts#L37-L41) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/usageRecords/types.ts#L57-L61) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/usageRecords/index.test.ts#L103-L191)

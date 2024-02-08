@@ -33,4 +33,4 @@ declare function getAuthenticatedUser(): Promise<FetchResponse<User>>;
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/users/index.ts) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/users/types.ts) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/users/index.test.ts)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/users/index.ts) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/users/types.ts) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/users/index.test.ts)

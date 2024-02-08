@@ -48,7 +48,7 @@ Returns a variant object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/variants/index.ts#L12-L17) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/variants/types.ts#L145) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/variants/index.test.ts#L124-L306)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/variants/index.ts#L12-L17) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/variants/types.ts#L145) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/variants/index.test.ts#L124-L306)
 
 # listVariants
 
@@ -119,4 +119,4 @@ Returns a paginated list of variant objects ordered by sort.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/variants/index.ts#L32-L36) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/variants/types.ts#L146) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/variants/index.test.ts#L15-L122)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/variants/index.ts#L32-L36) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/variants/types.ts#L146) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/variants/index.test.ts#L15-L122)

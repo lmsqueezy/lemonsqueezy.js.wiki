@@ -48,7 +48,7 @@ Returns a discount redemption object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/discountRedemptions/index.ts#L17-L22) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/discountRedemptions/types.ts#L48-L51) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/discountRedemptions/index.test.ts#L136-L246)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/discountRedemptions/index.ts#L17-L22) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/discountRedemptions/types.ts#L48-L51) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/discountRedemptions/index.test.ts#L136-L246)
 
 # listDiscountRedemptions
 
@@ -119,4 +119,4 @@ Returns a paginated list of discount redemption objects ordered by `created_at` 
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/discountRedemptions/index.ts#L37-L41) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/discountRedemptions/types.ts#L52-L56) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/discountRedemptions/index.test.ts#L15-L134)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/discountRedemptions/index.ts#L37-L41) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/discountRedemptions/types.ts#L52-L56) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/discountRedemptions/index.test.ts#L15-L134)

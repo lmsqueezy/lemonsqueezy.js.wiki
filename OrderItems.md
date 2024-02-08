@@ -48,7 +48,7 @@ Returns an order item object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/orderItems/index.ts#L12-L17) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/orderItems/types.ts#L62) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/orderItems/index.test.ts#L144-L260)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orderItems/index.ts#L12-L17) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orderItems/types.ts#L62) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/orderItems/index.test.ts#L144-L260)
 
 # listOrderItems
 
@@ -120,4 +120,4 @@ Returns a paginated list of order item objects ordered by `id`.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/orderItems/index.ts#L33-L37) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/orderItems/types.ts#L63) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/orderItems/index.test.ts#L16-L142)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orderItems/index.ts#L33-L37) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orderItems/types.ts#L63) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/orderItems/index.test.ts#L16-L142)

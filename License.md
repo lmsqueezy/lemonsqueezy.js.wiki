@@ -36,7 +36,7 @@ declare function activateLicense(licenseKey: string, instanceName: string): Prom
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/license/index.ts#L11-L21) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/license/types.ts#L36-L38) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/license/index.test.ts#L21-L159)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/license/index.ts#L11-L21) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/license/types.ts#L36-L38) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/license/index.test.ts#L21-L159)
 
 # validateLicense
 
@@ -86,7 +86,7 @@ declare function validateLicense(licenseKey: string, instanceId?: string): Promi
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/license/index.ts#L30-L43) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/license/types.ts#L39-L41) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/license/index.test.ts#L161-L339)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/license/index.ts#L30-L43) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/license/types.ts#L39-L41) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/license/index.test.ts#L161-L339)
 
 # deactivateLicense
 
@@ -127,4 +127,4 @@ declare function deactivateLicense(licenseKey: string, instanceId: string): Prom
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/license/index.ts#L52-L65) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/license/types.ts#L42-L44) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/license/index.test.ts#L341-L472)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/license/index.ts#L52-L65) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/license/types.ts#L42-L44) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/license/index.test.ts#L341-L472)

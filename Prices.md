@@ -48,7 +48,7 @@ Returns a price object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/prices/index.ts#L12-L17) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/prices/types.ts#L174) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/prices/index.test.ts#L113-L255)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/prices/index.ts#L12-L17) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/prices/types.ts#L174) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/prices/index.test.ts#L113-L255)
 
 # listVariants
 
@@ -118,4 +118,4 @@ Returns a paginated list of price objects ordered by `created_at` (descending).
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/prices/index.ts#L31-L35) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/prices/types.ts#L175) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/prices/index.test.ts#L14-L111)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/prices/index.ts#L31-L35) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/prices/types.ts#L175) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/prices/index.test.ts#L14-L111)

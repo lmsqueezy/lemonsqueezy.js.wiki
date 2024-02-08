@@ -40,7 +40,7 @@ Returns a license key object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/licenseKeys/index.ts#L55-L72) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/licenseKeys/types.ts#L125) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/licenseKeys/index.test.ts#L386-L559)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/licenseKeys/index.ts#L55-L72) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/licenseKeys/types.ts#L125) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/licenseKeys/index.test.ts#L386-L559)
 
 # getLicenseKey
 
@@ -92,7 +92,7 @@ Returns a license key object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/licenseKeys/index.ts#L18-L23) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/licenseKeys/types.ts#L125) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/licenseKeys/index.test.ts#L222-L384)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/licenseKeys/index.ts#L18-L23) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/licenseKeys/types.ts#L125) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/licenseKeys/index.test.ts#L222-L384)
 
 # listLicenseKeys
 
@@ -165,4 +165,4 @@ Returns a paginated list of license key objects ordered by `id`.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/licenseKeys/index.ts#L40-L44) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/licenseKeys/types.ts#L126) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/licenseKeys/index.test.ts#L19-L220)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/licenseKeys/index.ts#L40-L44) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/licenseKeys/types.ts#L126) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/licenseKeys/index.test.ts#L19-L220)

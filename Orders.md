@@ -48,7 +48,7 @@ Returns an order object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/orders/index.ts#L19-L24) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/orders/types.ts#L211) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/orders/index.test.ts#L172-L434)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/index.ts#L19-L24) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/types.ts#L211) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/orders/index.test.ts#L172-L434)
 
 # listOrders
 
@@ -119,4 +119,4 @@ Returns a paginated list of order objects ordered by `created_at` (descending).
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/orders/index.ts#L39-L43) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/orders/types.ts#L212) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/orders/index.test.ts#L15-L170)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/index.ts#L39-L43) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/types.ts#L212) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/orders/index.test.ts#L15-L170)

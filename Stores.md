@@ -46,7 +46,7 @@ declare function getStore(storeId: number | string, params?: GetStoreParams): Pr
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/stores/index.ts#L12-L15) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/stores/types.ts#L79) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/stores/index.test.ts#L87-L219)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/stores/index.ts#L12-L15) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/stores/types.ts#L79) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/stores/index.test.ts#L87-L219)
 
 # listStores
 
@@ -104,4 +104,4 @@ declare function listStores(params?: ListStoresParams): Promise<FetchResponse<Li
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/stores/index.ts#L27-L29) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/stores/types.ts#L80) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/stores/index.test.ts#L12-L85)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/stores/index.ts#L27-L29) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/08f0717cd4d37ff6fc543740dceea1a0c4cb25f9/src/stores/types.ts#L80) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/stores/index.test.ts#L12-L85)

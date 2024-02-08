@@ -42,7 +42,7 @@ Returns a webhook object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/webhooks/index.ts#L17-L45) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/webhooks/types.ts#L54) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/webhooks/index.test.ts#L15-L64)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/webhooks/index.ts#L17-L45) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/webhooks/types.ts#L54) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/webhooks/index.test.ts#L15-L64)
 
 # updateWebhook
 
@@ -84,7 +84,7 @@ Returns a webhook object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/webhooks/index.ts#L69-L89) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/webhooks/types.ts#L54) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/webhooks/index.test.ts#L66-L113)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/webhooks/index.ts#L69-L89) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/webhooks/types.ts#L54) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/webhooks/index.test.ts#L66-L113)
 
 # deleteWebhook
 
@@ -125,7 +125,7 @@ Returns a status code `204` and `No Content` response on success.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/webhooks/index.ts#L97-L103) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/webhooks/index.test.ts#L276-L291)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/webhooks/index.ts#L97-L103) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/webhooks/index.test.ts#L276-L291)
 
 # getWebhook
 
@@ -175,7 +175,7 @@ Returns a webhook object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/webhooks/index.ts#L55-L60) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/webhooks/types.ts#L54) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/webhooks/index.test.ts#L115-L187)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/webhooks/index.ts#L55-L60) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/webhooks/types.ts#L54) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/webhooks/index.test.ts#L115-L187)
 
 # listWebhooks
 
@@ -245,4 +245,4 @@ Returns a paginated list of subscription objects ordered by `created_at` (descen
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/webhooks/index.ts#L117-L121) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/webhooks/types.ts#L55) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/webhooks/index.test.ts#L189-L274)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/webhooks/index.ts#L117-L121) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/webhooks/types.ts#L55) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/webhooks/index.test.ts#L189-L274)

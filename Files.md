@@ -48,7 +48,7 @@ Returns a file object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/files/index.ts#L12-L17) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/files/types.ts#L63) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/files/index.test.ts#L14-L119)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/files/index.ts#L12-L17) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/files/types.ts#L63) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/files/index.test.ts#L14-L119)
 
 # listFiles
 
@@ -118,4 +118,4 @@ Returns a paginated list of file objects ordered by `sort`.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/files/index.ts#L31-L35) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/files/types.ts#L64) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/files/index.test.ts#L121-L239)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/files/index.ts#L31-L35) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/files/types.ts#L64) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/files/index.test.ts#L121-L239)

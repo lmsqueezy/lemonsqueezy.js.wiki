@@ -48,7 +48,7 @@ Returns a license key instance object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/licenseKeyInstances/index.ts#L17-L22) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/licenseKeyInstances/types.ts#L32-L35) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/licenseKeyInstances/index.test.ts#L119-L193)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/licenseKeyInstances/index.ts#L17-L22) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/licenseKeyInstances/types.ts#L32-L35) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/licenseKeyInstances/index.test.ts#L119-L193)
 
 # listLicenseKeyInstances
 
@@ -118,4 +118,4 @@ Returns a paginated list of license key instance objects ordered by `id`.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/licenseKeyInstances/index.ts#L47-L51) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/licenseKeyInstances/types.ts#L36-L40) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/licenseKeyInstances/index.test.ts#L25-L117)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/licenseKeyInstances/index.ts#L47-L51) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/licenseKeyInstances/types.ts#L36-L40) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/licenseKeyInstances/index.test.ts#L25-L117)

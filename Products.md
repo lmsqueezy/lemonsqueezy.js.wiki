@@ -48,7 +48,7 @@ Returns a product object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/products/index.ts#L12-L17) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/products/types.ts#L77) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/products/index.test.ts#L113-L253)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/products/index.ts#L12-L17) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/products/types.ts#L77) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/products/index.test.ts#L113-L253)
 
 # listProducts
 
@@ -118,4 +118,4 @@ Returns a paginated list of product objects ordered by `name`.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/products/index.ts#L31-L35) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/products/types.ts#L78) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/products/index.test.ts#L13-L111)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/products/index.ts#L31-L35) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/products/types.ts#L78) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/products/index.test.ts#L13-L111)

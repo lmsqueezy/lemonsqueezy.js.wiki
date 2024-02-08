@@ -51,7 +51,7 @@ Returns a subscription invoice object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptionInvoices/index.ts#L17-L25) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptionInvoices/types.ts#L175) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/subscriptionInvoices/index.test.ts#L152-L348)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptionInvoices/index.ts#L17-L25) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptionInvoices/types.ts#L175) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/subscriptionInvoices/index.test.ts#L152-L348)
 
 # listSubscriptionInvoices
 
@@ -124,4 +124,4 @@ Returns a paginated list of subscription invoice objects ordered by `created_at`
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptionInvoices/index.ts#L42-L46) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptionInvoices/types.ts#L179-L183) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/subscriptionInvoices/index.test.ts#L17-L150)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptionInvoices/index.ts#L42-L46) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptionInvoices/types.ts#L179-L183) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/subscriptionInvoices/index.test.ts#L17-L150)

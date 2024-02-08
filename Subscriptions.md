@@ -38,7 +38,7 @@ Returns a subscription object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptions/index.ts#L38-L61) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptions/types.ts#L255-L297) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/subscriptions/index.test.ts#L428-L561)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptions/index.ts#L38-L61) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptions/types.ts#L255-L297) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/subscriptions/index.test.ts#L428-L561)
 
 # cancelSubscription
 
@@ -79,7 +79,7 @@ Returns the Subscription object in a cancelled state.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptions/index.ts#L69-L75) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptions/types.ts#L298) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/subscriptions/index.test.ts#L402-L426)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptions/index.ts#L69-L75) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptions/types.ts#L298) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/subscriptions/index.test.ts#L402-L426)
 
 # getSubscription
 
@@ -131,7 +131,7 @@ Returns a subscription object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptions/index.ts#L24-L29) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptions/types.ts#L298) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/subscriptions/index.test.ts#L174-L400)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptions/index.ts#L24-L29) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptions/types.ts#L298) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/subscriptions/index.test.ts#L174-L400)
 
 # listSubscriptions
 
@@ -206,4 +206,4 @@ Returns a paginated list of subscription objects ordered by `created_at` (descen
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptions/index.ts#L94-L98) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/subscriptions/types.ts#L299-L303) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/subscriptions/index.test.ts#L25-L172)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptions/index.ts#L94-L98) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/subscriptions/types.ts#L299-L303) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/subscriptions/index.test.ts#L25-L172)

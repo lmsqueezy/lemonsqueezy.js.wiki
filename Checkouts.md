@@ -58,7 +58,7 @@ Returns a checkout object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/checkouts/index.ts#L18-L60) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/checkouts/types.ts#L495) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/checkouts/index.test.ts#L19-L451)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/checkouts/index.ts#L18-L60) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/checkouts/types.ts#L495) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/checkouts/index.test.ts#L19-L451)
 
 # getCheckout
 
@@ -110,7 +110,7 @@ Returns a checkout object.
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/checkouts/index.ts#L70-L75) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/checkouts/types.ts#L495) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/checkouts/index.test.ts#L453-L817)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/checkouts/index.ts#L70-L75) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/checkouts/types.ts#L495) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/checkouts/index.test.ts#L453-L817)
 
 # listCheckouts
 
@@ -181,4 +181,4 @@ Returns a paginated list of checkout objects ordered by `created_at` (descending
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/checkouts/index.ts#L90-L94) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/checkouts/types.ts#L496) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/checkouts/index.test.ts#L819-L937)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/checkouts/index.ts#L90-L94) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/checkouts/types.ts#L496) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/checkouts/index.test.ts#L819-L937)

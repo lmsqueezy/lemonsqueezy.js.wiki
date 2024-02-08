@@ -59,4 +59,4 @@ declare function lemonSqueezySetup(config: Config): Config;
 
 ## Source
 
-[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/internal/setup/index.ts) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/src/internal/setup/types.ts) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/c048b262fb7ff9604a321c7aaeaff6d27faa8b8c/test/internal/configure.test.ts)
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/internal/setup/index.ts) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/internal/setup/types.ts) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/internal/configure.test.ts)
