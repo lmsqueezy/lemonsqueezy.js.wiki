@@ -36,7 +36,7 @@ declare function getOrder(orderId: number | string, params?: GetOrderParams): Pr
 
 ## Returns
 
-Returns an order object.
+Returns an Order object.
 
 ```ts
 {
