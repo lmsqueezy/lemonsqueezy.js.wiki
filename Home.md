@@ -6,7 +6,7 @@ For the complete Lemon Squeezy API docs, please read the [API introduction page]
 
 ---
 
-- Only three functions (`activateLicense`,`validateLicense`, `deactivateLicense`) operate without requiring an API key. To use other functions, you must employ `lemonSqueezySetup` to configure the `apiKey` before utilization.
+- Only three functions (`activateLicense`,`validateLicense`, `deactivateLicense`) operate without requiring an API key. To use other functions, you must use `lemonSqueezySetup` to configure the `apiKey` before utilization.
 
 - For functions starting with `get` (`getXXX` functions), the parameters include a required `id` parameter and an optional `params` object parameter. The `params` object parameter includes an optional `include` property (an array of strings) to specify the **related resources** to include in the response.
 
@@ -69,6 +69,7 @@ For the complete Lemon Squeezy API docs, please read the [API introduction page]
 
 - [`getOrder`](https://github.com/lmsqueezy/lemonsqueezy.js/wiki/Orders#getOrder) - retrieve an order
 - [`listOrders`](https://github.com/lmsqueezy/lemonsqueezy.js/wiki/Orders#listOrders) - list all orders
+- [`generateOrderInvoice`](https://github.com/lmsqueezy/lemonsqueezy.js/wiki/Orders#generateOrderInvoice) - generate order invoice
 
 ## Order Items
 

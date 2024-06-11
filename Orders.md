@@ -120,3 +120,69 @@ Returns a paginated list of order objects ordered by `created_at` (descending).
 ## Source
 
 [Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/index.ts#L39-L43) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/types.ts#L212) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/orders/index.test.ts#L15-L170)
+
+# generateOrderInvoice
+
+Generates a new invoice for the given order with given parameters.
+
+## Usage
+
+```ts
+import { type OrderInvoice, type GenerateOrderInvoiceParams, generateOrderInvoice } from '@lemonsqueezy/lemonsqueezy.js';
+
+const orderId = 12345;
+const { statusCode, error, data } = await generateOrderInvoice(orderId);
+```
+
+With optional parameters:
+
+```ts
+import { type OrderInvoice, type GenerateOrderInvoiceParams, generateOrderInvoice } from '@lemonsqueezy/lemonsqueezy.js';
+
+const orderId = 12345;
+const { statusCode, error, data } = await generateOrderInvoice(orderId, {
+	name: 'John Doe',
+	address: '123 Main St',
+	city: 'San Francisco',
+	state: 'CA',
+	zipCode: 94105,
+	country: 'US',
+	notes: 'Thank you for your business!',
+});
+```
+
+## Type Declarations
+
+```ts
+/**
+ * Generate order invoice.
+ *
+ * @param orderId The given order id.
+ * @param [params] (Optional) Then given parameters.
+ * @param [params.name] (Optional) The full name of the customer.
+ * @param [params.address] (Optional) The street address of the customer.
+ * @param [params.city] (Optional) The city of the customer.
+ * @param [params.state] (Optional) The state of the customer.
+ * @param [params.zipCode] (Optional) The ZIP code of the customer.
+ * @param [params.country] (Optional) The country of the customer.
+ * @param [params.notes] (Optional) Any additional notes to include on the invoice.
+ * @returns A link to download the generated invoice.
+ */
+declare function generateOrderInvoice(orderId: number | string, params?: GenerateOrderInvoiceParams): Promise<FetchResponse<OrderInvoice>>;
+```
+
+## Returns
+
+Returns a link to download the generated invoice.
+
+```ts
+{
+	statusCode: number | null;
+	error: Error | null;
+	data: OrderInvoice | null;
+}
+```
+
+## Source
+
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/index.ts) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/types.ts) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/orders/index.test.ts)
