@@ -143,10 +143,10 @@ const orderId = 12345;
 const { statusCode, error, data } = await generateOrderInvoice(orderId, {
 	name: 'John Doe',
 	address: '123 Main St',
-	city: 'San Francisco',
+	city: 'Anytown',
 	state: 'CA',
-	zipCode: 94105,
 	country: 'US',
+	zipCode: 12345,
 	notes: 'Thank you for your business!',
 });
 ```
