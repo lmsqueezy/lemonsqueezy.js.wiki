@@ -224,3 +224,7 @@ Returns an Order object.
 	data: Order | null;
 }
 ```
+
+## Source
+
+[Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/index.ts) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/types.ts) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/orders/index.test.ts)

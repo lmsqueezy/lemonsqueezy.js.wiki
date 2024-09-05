@@ -19,7 +19,7 @@ For the complete Lemon Squeezy API docs, please read the [API introduction page]
 - The function return value is an object containing three attributes: `statusCode`, `error`, and `data`. `statusCode` is the status code of the request, `error` may be a request error, response error, or null, and `data` is the response data from the Lemon Squeezy API.
 
 > [!CAUTION]
-> 
+>
 > Be sure to keep your API keys secure! Do not share your API keys in publicly accessible areas such as GitHub, client-side code, and so forth.
 
 ---
@@ -72,6 +72,7 @@ For the complete Lemon Squeezy API docs, please read the [API introduction page]
 - [`getOrder`](https://github.com/lmsqueezy/lemonsqueezy.js/wiki/Orders#getOrder) - retrieve an order
 - [`listOrders`](https://github.com/lmsqueezy/lemonsqueezy.js/wiki/Orders#listOrders) - list all orders
 - [`generateOrderInvoice`](https://github.com/lmsqueezy/lemonsqueezy.js/wiki/Orders#generateOrderInvoice) - generate order invoice
+- [`issueOrderRefund`](https://github.com/lmsqueezy/lemonsqueezy.js/wiki/Orders#issueOrderRefund) - issue order refund
 
 ## Order Items
 
