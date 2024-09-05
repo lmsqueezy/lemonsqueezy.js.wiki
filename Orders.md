@@ -186,3 +186,41 @@ Returns a link to download the generated invoice.
 ## Source
 
 [Source](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/index.ts) ~ [Type](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/src/orders/types.ts) ~ [Test](https://github.com/lmsqueezy/lemonsqueezy.js/blob/main/test/orders/index.test.ts)
+
+# issueOrderRefund
+
+Issues a partial refund for the order with given `id` and given `amount` in cents.
+
+## Usage
+
+```ts
+import { issueOrderRefund } from '@lemonsqueezy/lemonsqueezy.js';
+
+const orderId = 12345;
+const amount = 100;
+const { statusCode, error, data } = await issueOrderRefund(orderId, amount);
+```
+
+## Type Declarations
+
+```ts
+/**
+ * Issues a partial refund of the order.
+ *
+ * @param orderId The order id.
+ * @param amount The amount in cents to refund. Must be less than the total amount of the order.
+ */
+declare function issueOrderRefund(orderId: number | string, amount: number): Promise<FetchResponse<Order>>;
+```
+
+## Returns
+
+Returns an Order object.
+
+```ts
+{
+	statusCode: number | null;
+	error: Error | null;
+	data: Order | null;
+}
+```
